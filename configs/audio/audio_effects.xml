@@ -27,7 +27,7 @@
         <library name="dap" path="libswdap.so"/>
         <library name="dvl" path="libdlbvol.so"/>
         <!-- DOLBY SPATIALIZER -->
-        <library name="spatializer" path="libswspatializer.so"/>
+        <!-- libswspatializer.so is absent from the LI7 stock dump; do not register it. -->
         <!-- DOLBY GAME -->
         <library name="gamedap" path="libswgamedap.so"/>
         <!-- DTS ADD LIBRARY: don't remove it -->
@@ -81,7 +81,7 @@
         <effect name="dlb_system_listener" library="dvl" uuid="874db4d8-051d-4b7b-bd95-a3bebc837e9e"/>
         <effect name="dlb_notification_listener" library="dvl" uuid="1f0091e3-6ad8-40fe-9b09-5948f9a26e7e"/>
         <!-- DOLBY SPATIALIZER -->
-        <effect name="spatializer" library="spatializer" uuid="ccd4cf09-a79d-46c2-9aae-06a1698d6c8f"/>
+        <!-- Spatializer effect omitted because its implementation library is absent. -->
         <!-- DOLBY GAME -->
         <effect name="gamedap" library="gamedap" uuid="3783c334-d3a0-4d13-874f-0032e5fb80e2"/>
         <!-- DTS ADD UUID: don't remove it -->
