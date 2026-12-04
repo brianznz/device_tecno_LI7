@@ -514,3 +514,4 @@ PRODUCT_COPY_FILES += \
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/tecno/LI7/LI7-vendor.mk)
+$(call inherit-product, vendor/tecno/LI7/audio-blobs.mk)
